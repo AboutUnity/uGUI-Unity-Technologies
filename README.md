@@ -30,3 +30,11 @@ Please see the LICENSE file.
 
 ### Will you be taking pull requests? ###
 At this stage the UI system is undergoing further development internally with many design decisions still being debated and implemented. Also, we are waiting to see the volume of pull requests and the time it will take the process them. As such, we are prioritizing first bug fix pull requests and will iterate on this process going forward.
+
+## 中文阅读说明
+
+`2019.1` 分支保留了 Unity UI 的历史源码。原作者说明，从 Unity 2019.2 起，uGUI 随编辑器以 `com.unity.ugui` 包提供。
+
+要读这个分支的代码，可以打开解决方案，或直接查看 UI 组件与事件系统的源码。
+
+[解决方案](UISystem.sln) · [UI 组件](UnityEngine.UI/UI) · [事件系统](UnityEngine.UI/EventSystem)
